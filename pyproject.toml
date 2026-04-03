@@ -1,0 +1,8 @@
+[project]
+name = "3x-ui-custom-installer"
+version = "0.1.0"
+description = "A custom installer repository for 3x-ui"
+authors = [{name = "User"}]
+requires-python = ">=3.10"
+dependencies = []
+

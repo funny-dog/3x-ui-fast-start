@@ -1,0 +1,22 @@
+{
+  "panel": {
+    "listen_ip": "127.0.0.1",
+    "base_path": "panel"
+  },
+  "inbounds": [
+    {
+      "remark": "{MAIN_REMARK}",
+      "port": "{MAIN_PORT}",
+      "protocol": "vless",
+      "settings_type": "vless",
+      "stream_settings_type": "tcp_reality"
+    },
+    {
+      "remark": "{XHTTP_REMARK}",
+      "port": "{XHTTP_PORT}",
+      "protocol": "vless",
+      "settings_type": "vless_xhttp",
+      "stream_settings_type": "xhttp_reality"
+    }
+  ]
+}

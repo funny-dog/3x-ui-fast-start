@@ -1,0 +1,11 @@
+services:
+  x-ui:
+    image: ghcr.io/mhsanaei/3x-ui:${UPSTREAM_VERSION}
+    container_name: 3x-ui
+    volumes:
+      - /etc/x-ui:/etc/x-ui:rw
+      - /etc/letsencrypt:/etc/letsencrypt:ro # For certificates if needed
+    environment:
+      - TZ=Asia/Tehran
+    restart: unless-stopped
+    network_mode: host

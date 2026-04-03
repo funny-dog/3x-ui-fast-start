@@ -1,0 +1,11 @@
+.env
+.env.local
+*.secret.env
+/deployment/
+/.venv/
+/__pycache__/
+*.pyc
+/rendered-compose.yml
+.DS_Store
+*.db
+*.db-journal
